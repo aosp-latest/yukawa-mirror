@@ -61,6 +61,6 @@ jobs:
     - name: Sync
       shell: bash
       run: |
-        wget -c -nv https://github.com/entireio/git-sync/releases/download/v0.7.0/git-sync_0.7.0_linux_amd64.tar.gz
+        wget -c -nv https://github.com/entireio/git-sync/releases/download/v0.10.0/git-sync_0.10.0_linux_amd64.tar.gz
         tar -zxvf git-sync_*.tar.gz
         ./git-sync sync --progress -v --branch ${{ matrix.branch }} --target-token '${{ secrets.CI_TOKEN }}' ${{ matrix.source }} ${{ matrix.target }}
